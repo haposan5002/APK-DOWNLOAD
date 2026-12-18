@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+
+:root {
+  --green: #176b58;
+  --green-dark: #124f42;
+  --ink: #18342c;
+  --muted: #64766e;
+  --line: #e2eae5;
+  --surface: #ffffff;
+  --page: #f5f8f6;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--page);
+  font-family: "DM Sans", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.site-header {
+  width: min(100% - 40px, 960px);
+  margin: 0 auto;
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.brand { display: flex; align-items: center; gap: 11px; text-decoration: none; color: var(--ink); font-weight: 800; letter-spacing: .06em; font-size: 13px; }
+.brand-icon {
+  display: grid; place-items: center; width: 36px; height: 36px;
+  border-radius: 11px; color: white; background: var(--green);
+  font: 800 17px "Manrope", sans-serif;
+}
+.platform-label {
+  color: var(--green); background: #e7f1ec; border-radius: 999px;
+  padding: 7px 11px; font-size: 10px; font-weight: 700; letter-spacing: .1em;
+}
+main { width: min(100% - 40px, 680px); margin: 34px auto 70px; }
+.hero {
+  background: var(--surface); border: 1px solid var(--line); border-radius: 25px;
+  padding: 48px 34px 35px; text-align: center; box-shadow: 0 14px 40px rgba(25, 65, 48, .045);
+}
+.app-icon-wrap {
+  position: relative; width: 94px; height: 94px; margin: 0 auto 24px;
+  border-radius: 27px; background: #e6f1eb; overflow: hidden;
+}
+.app-icon-wrap img { width: 100%; height: 100%; object-fit: cover; }
+.fallback-icon { display: none; place-items: center; width: 100%; height: 100%; color: var(--green); font-size: 42px; }
+.eyebrow { margin: 0 0 10px; color: var(--green); font-size: 10px; font-weight: 700; letter-spacing: .16em; }
+h1, h2, h3, p { margin-top: 0; }
+h1, h2, h3 { font-family: "Manrope", sans-serif; }
+h1 { margin-bottom: 12px; font-size: clamp(27px, 6vw, 38px); letter-spacing: -.045em; line-height: 1.15; }
+.intro { max-width: 440px; margin: 0 auto; color: var(--muted); font-size: 15px; line-height: 1.7; }
+.download-button {
+  display: flex; align-items: center; justify-content: center; gap: 11px;
+  width: min(100%, 390px); min-height: 54px; margin: 28px auto 13px;
+  border-radius: 13px; color: #fff; background: var(--green);
+  text-decoration: none; font-weight: 700; transition: background .2s, transform .2s;
+}
+.download-button:hover { background: var(--green-dark); transform: translateY(-1px); }
+.download-button:focus-visible, .contact-link:focus-visible { outline: 3px solid #a6d8c5; outline-offset: 3px; }
+.download-button span:first-child { font-size: 21px; }
+.file-meta { margin: 0; color: var(--muted); font-size: 12px; }
+.download-note { min-height: 18px; margin: 12px 0 0; color: #9a5b18; font-size: 12px; }
+.guide { padding: 43px 8px 0; }
+.section-heading { margin-bottom: 20px; }
+.section-heading h2, .contact h2 { margin: 0; font-size: 23px; letter-spacing: -.035em; }
+.steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
+.steps li { display: flex; gap: 16px; padding: 19px 0; border-bottom: 1px solid var(--line); }
+.step-icon {
+  flex: 0 0 42px; height: 42px; display: grid; place-items: center;
+  border-radius: 13px; background: #e7f1ec; color: var(--green); font-size: 21px; font-weight: 700;
+}
+.steps h3 { margin: 1px 0 5px; font-size: 15px; }
+.steps p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.65; }
+.security-note {
+  margin: 20px 0 0; padding: 14px 16px; border: 1px solid #e8e6d9;
+  border-radius: 12px; background: #fbfaf5; color: #716b51; font-size: 12px; line-height: 1.65;
+}
+.contact {
+  margin-top: 38px; padding: 25px; border: 1px solid var(--line);
+  border-radius: 18px; background: #fff;
+}
+.contact h2 { font-size: 19px; margin-bottom: 8px; }
+.contact p { margin-bottom: 12px; color: var(--muted); font-size: 13px; line-height: 1.6; }
+.contact-link { color: var(--green); font-size: 13px; font-weight: 700; text-decoration: none; }
+footer { padding: 0 20px 28px; text-align: center; color: #8a9991; font-size: 11px; }
+footer p { margin: 4px 0; }
+@media (max-width: 520px) {
+  .site-header { width: calc(100% - 32px); min-height: 66px; }
+  main { width: calc(100% - 28px); margin-top: 20px; }
+  .hero { padding: 35px 21px 27px; border-radius: 20px; }
+  .guide { padding: 35px 4px 0; }
+  .contact { padding: 21px; }
+}
