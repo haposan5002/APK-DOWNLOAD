@@ -9,7 +9,7 @@ const APP_CONFIG = {
   description: "Deskripsi aplikasi penelitian",
   version: "1.0.0",
   fileSize: "15 MB",
-  googleDriveUrl: "LINK_GOOGLE_DRIVE",
+  googleDriveUrl: "https://drive.google.com/drive/folders/16-Qp5C00n-46HxkkkM7KCqdwpWKglVKg?usp=share_link",
   contactLabel: "Hubungi peneliti",
   contactUrl: ""
 };
